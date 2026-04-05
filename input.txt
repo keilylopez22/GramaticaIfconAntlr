@@ -1,0 +1,17 @@
+# Verificar edad
+if edad >= 18:
+INDENT
+# Es mayor de edad
+if pais == "GT":
+INDENT
+# Guatemala
+DEDENT
+DEDENT
+elif edad >= 13:
+INDENT
+# Es adolescente
+DEDENT
+else:
+INDENT
+# Es nino
+DEDENT
